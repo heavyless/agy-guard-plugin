@@ -1,0 +1,17 @@
+{
+  "name": "agy-guard",
+  "displayName": "AGY Guard",
+  "description": "Pre-execution command safety hook and security audit skill for Antigravity agents.",
+  "version": "1.0.0",
+  "author": {
+    "name": "heavyless",
+    "url": "https://github.com/heavyless"
+  },
+  "repository": "https://github.com/heavyless/agy-guard-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run a security audit on this repository before release",
+    "Check for leaked secrets, unsafe shell commands, and risky dependencies",
+    "Review our CI/CD and environment variable handling for security gaps"
+  ]
+}
